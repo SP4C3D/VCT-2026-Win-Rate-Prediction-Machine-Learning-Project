@@ -20,9 +20,9 @@ An academic machine learning study investigating whether a Valorant team's aggre
 
 | Evaluation Stage | Dataset | Teams (`n`) | Pearson `r` | R² Score | MAE | MSE | RMSE |
 |---|---|---:|---:|---:|---:|---:|---:|
-| **Descriptive Correlation** | VCT 2024–2025 (`Matches >= 5`) | 51 | **0.8861** | — | — | — | — |
-| **Random Holdout Split (20%)** | VCT 2024–2025 (40 train / 11 test) | 11 | — | **0.6850** | 8.11% | 106.49 | 10.32% |
-| **Temporal Validation (Unseen)** | VCT 2026 (all competing teams) | 48 | — | **0.4859** | **13.69%** | 288.65 | 16.99% |
+| **Descriptive Correlation** | VCT 2024–2025 (`Matches >= 5`) | 51 | **0.8861** | - | - | - | - |
+| **Random Holdout Split (20%)** | VCT 2024–2025 (40 train / 11 test) | 11 | - | **0.6850** | 8.11% | 106.49 | 10.32% |
+| **Temporal Validation (Unseen)** | VCT 2026 (all competing teams) | 48 | - | **0.4859** | **13.69%** | 288.65 | 16.99% |
 
 > **Example prediction:** A team with an average **Rating 2.0 of `1.15`** is predicted to achieve a **61.04%** win rate.
 
@@ -79,7 +79,7 @@ Rating 2.0 is a composite metric capturing round-by-round tactical and mechanica
 $$\text{VLR Rating} \approx 0.898\,\text{KPR} + 0.228\,\text{APR} - 0.434\,\text{DPR} + 0.0025\,\text{ADRa} + 0.434\,\text{SR} + 0.313\,\text{KAST} + 0.175$$
 
 ### 2. Data Preprocessing & Aggregation
-Only the 6 CSV files actively used by the pipeline (~5.5 MB total) are stored in `data/` — see [data/README.md](data/README.md):
+Only the 6 CSV files actively used by the pipeline (~5.5 MB total) are stored in `data/` - see [data/README.md](data/README.md):
 - **Training pool (VCT 2024–2025):** 22,539 merged player-match records across 370 qualified players and 51 qualified teams (`Matches >= 5`).
 - **Temporal validation pool (VCT 2026):** 3,770 merged player-match records across 48 teams (no `Matches >= 5` threshold applied on validation, matching the paper).
 - Match winners are reconstructed directly from `Team A Score` vs. `Team B Score` in `scores.csv`, then joined to `players_stats.csv` on `Tournament`, `Stage`, and `Match Type`.
@@ -99,7 +99,7 @@ Standard random `train_test_split` leaks cross-season meta context into the test
 
 ## Try It Yourself
 
-You can explore this project in **3 ways** — zero setup in the browser, an interactive web app, or locally in your IDE.
+You can explore this project in **3 ways** - zero setup in the browser, an interactive web app, or locally in your IDE.
 
 ### Option 1: Google Colab (Zero Setup, 1-Click)
 
@@ -127,7 +127,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-> **Tip — Share a free live URL:** Deploy this repo directly on [Streamlit Community Cloud](https://share.streamlit.io/) by selecting the repository, branch `main`, and main file path `app.py`.
+> **Tip - Share a free live URL:** Deploy this repo directly on [Streamlit Community Cloud](https://share.streamlit.io/) by selecting the repository, branch `main`, and main file path `app.py`.
 
 ### Option 3: Local IDE / CLI (VS Code, PyCharm, Terminal)
 
@@ -151,7 +151,7 @@ python src/predict.py --team "100 Thieves"
 python src/predict.py
 ```
 
-You can also open [`notebooks/vct_winrate_prediction.ipynb`](notebooks/vct_winrate_prediction.ipynb) directly in **VS Code**, **PyCharm**, or **JupyterLab** — it automatically detects the local `data/` directory.
+You can also open [`notebooks/vct_winrate_prediction.ipynb`](notebooks/vct_winrate_prediction.ipynb) directly in **VS Code**, **PyCharm**, or **JupyterLab** - it automatically detects the local `data/` directory.
 
 ---
 
@@ -193,7 +193,7 @@ VCT-2026-Win-Rate-Prediction-Machine-Learning-Project/
 
 ## Authors & Acknowledgment
 
-**Authors** — Department of Informatics, Universitas Multimedia Nusantara (Tangerang, Banten, Indonesia):
+**Authors** - Department of Informatics, Universitas Multimedia Nusantara (Tangerang, Banten, Indonesia):
 - Felicia Aulia Suherman
 - Sebastian Benaya
 - Abthal Akbar
