@@ -221,4 +221,4 @@ If you reference this project or paper in academic work, please cite:
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the [MIT License](LICENSE)..
